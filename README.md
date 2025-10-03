@@ -21,7 +21,7 @@ Une application web moderne pour la gestion des collaborateurs et de leurs tâch
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/projetHub-E1.git
+git clone https://github.com/ThomasPaul01/projetHub-E1.git
 
 # Naviguer dans le dossier
 cd projetHub-E1
