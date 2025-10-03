@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProjetHub - Utilisateur</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <meta name="description" content="Détails de l'utilisateur et gestion des todos." property="og:description"/>
+</head>
+<body>
+<header class="site-header">
+    <div class="container">
+        <h1 class="logo">
+            <a href="index.html">
+                <span class="logo-icon">P</span>
+                <span class="logo-text">ProjetHub</span>
+            </a>
+        </h1>
+        <button class="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="site-nav" role="navigation" aria-label="Menu principal">
+            <ul role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Collaborateurs</a></li>
+                <li role="none"><a href="#projects" role="menuitem">Projets</a></li>
+                <li role="none"><a href="#statistiques" role="menuitem">Statistiques</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="user-details" class="section">
+        <div class="container">
+            <a href="index.html" class="back-button" aria-label="Retourner à la liste des collaborateurs">← Retour aux collaborateurs</a>
+            <div id="user-info" role="region" aria-label="Informations du collaborateur">
+            </div>
+            <div id="user-todos" role="region" aria-label="Tâches du collaborateur">
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de création de tâche -->
+    <div class="task-form-overlay" id="task-form-overlay" style="display: none;" role="dialog" aria-labelledby="task-form-title" aria-modal="true">
+        <div class="task-form-modal">
+            <div class="task-form-header">
+                <h3 id="task-form-title">Nouvelle tâche</h3>
+                <button class="close-form-btn" id="close-form-btn" type="button" aria-label="Fermer le formulaire">×</button>
+            </div>
+            <form class="task-form" id="task-form" role="form" aria-label="Formulaire de création de tâche">
+                <div class="form-group">
+                    <label for="task-title">Titre de la tâche</label>
+                    <input type="text" id="task-title" name="title" required placeholder="Saisir le titre de la tâche..." aria-describedby="title-help">
+                </div>
+                
+                <div class="form-group">
+                    <label for="task-description">Description (optionnelle)</label>
+                    <textarea id="task-description" name="description" rows="3" placeholder="Ajouter une description..." aria-describedby="description-help"></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="task-priority">Priorité</label>
+                        <select id="task-priority" name="priority" aria-label="Sélectionner le niveau de priorité de la tâche">
+                            <option value="low">Faible</option>
+                            <option value="medium" selected>Moyenne</option>
+                            <option value="high">Élevée</option>
+                            <option value="urgent">Urgente</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="task-status">Statut</label>
+                        <select id="task-status" name="completed" aria-label="Sélectionner le statut de la tâche">
+                            <option value="false" selected>En cours</option>
+                            <option value="true">Terminé</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-actions" role="group" aria-label="Actions du formulaire">
+                    <button type="button" class="btn-cancel" id="cancel-task-btn" aria-label="Annuler la création de tâche">Annuler</button>
+                    <button type="submit" class="btn-primary" aria-label="Créer la nouvelle tâche">Créer la tâche</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

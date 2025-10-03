@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProjetHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <meta name="description" content="Application de gestion de projets et de collaborateurs." property="og:description"/>
+    <meta property="og:title" content="ProjetHub - Gestion de Projets et Collaborateurs"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:image" content="assets/images/home-projetHub.png"/>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <h1 class="logo">
+            <a href="index.html">
+                <span class="logo-icon">P</span>
+                <span class="logo-text">ProjetHub</span>
+            </a>
+        </h1>
+        <button class="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="site-nav" role="navigation" aria-label="Menu principal">
+            <ul role="menubar">
+                <li role="none"><a href="index.html" class="active" role="menuitem" aria-current="page">Collaborateurs</a></li>
+                <li role="none"><a href="#projects" role="menuitem">Projets</a></li>
+                <li role="none"><a href="#statistiques" role="menuitem">Statistiques</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <section id="home" class="section">
+        <div class="container">
+            <h2 aria-label="Gestion des Collaborateurs">Gestion des Collaborateurs</h2>
+            <div class="search-filter-container">
+                <form class="search" role="search" aria-label="Recherche de collaborateurs">
+                    <label class="sr-only" for="search">Rechercher un collaborateur</label>
+                    <div class="search-container">
+                        <input id="search" name="search" type="search" placeholder="Rechercher…" inputmode="search" aria-describedby="search-suggestions" aria-autocomplete="list" aria-expanded="false" aria-label="Rechercher par nom, email ou entreprise" />
+                    </div>
+                </form>
+                <div class="filter-container">
+                    <label class="sr-only" for="sort-filter">Trier la liste des collaborateurs</label>
+                    <select id="sort-filter" class="sort-select" aria-label="Options de tri des collaborateurs">
+                        <option value="">Trier par</option>
+                        <option value="name-asc">Nom A-Z</option>
+                        <option value="name-desc">Nom Z-A</option>
+                        <option value="todos-completed-asc">Moins de todos complétés</option>
+                        <option value="todos-completed-desc">Plus de todos complétés</option>
+                    </select>
+                </div>
+            </div>
+            <div id="collaborators-list" role="region" aria-label="Liste des collaborateurs" aria-live="polite">
+
+            </div>
+        </div>
+    </section>
+
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
+
+   
