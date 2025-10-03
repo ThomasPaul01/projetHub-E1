@@ -1,83 +1,121 @@
-# ProjetHub
+# 🚀 ProjetHub
 
-Une application web simple pour la gestion des collaborateurs et de leurs tâches.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+
+Une application web moderne pour la gestion des collaborateurs et de leurs tâches, développée dans le cadre d'un projet académique.
+
+## 📸 Aperçu
 
 ![Page d'accueil](assets/images/home-projetHub.png)
 
-## 🚀 Comment lancer le projet
+## 🚀 Installation et démarrage rapide
 
 ### Prérequis
-- [Node.js](https://nodejs.org/) installé sur votre machine
-- Un navigateur web moderne (Chrome, Firefox, Safari, Edge)
+- [Node.js](https://nodejs.org/) (version 14+ recommandée)
+- Un navigateur web moderne
 
-### Installation et lancement
+### Installation
 
-1. **Extraire le fichier ZIP** dans un dossier de votre choix
+```bash
+# Cloner le repository
+git clone https://github.com/votre-username/projetHub-E1.git
 
-2. **Ouvrir un terminal/invite de commande** dans le dossier du projet
+# Naviguer dans le dossier
+cd projetHub-E1
 
-3. **Installer le serveur HTTP** (une seule fois) :
-   ```bash
-   npm install -g http-server
-   ```
+# Installer http-server globalement (si pas déjà fait)
+npm install -g http-server
+```
 
-4. **Lancer le serveur** :
-   ```bash
-   http-server
-   ```
+### Lancement
 
-5. **Ouvrir le projet** dans votre navigateur à l'adresse indiquée (généralement `http://localhost:8080`)
+```bash
+# Démarrer le serveur de développement
+http-server
 
-## 📋 Fonctionnalités
+# Le projet sera accessible sur http://localhost:8080
+```
 
-### Gestion des collaborateurs
-- Affichage de la liste des collaborateurs
-- Recherche par nom, email ou entreprise
-- Tri par nom ou nombre de tâches complétées
+### Alternative sans installation
 
-![Page utilisateur](assets/images/user-projetHub.png)
+Si vous préférez ne pas installer http-server :
 
-### Gestion des tâches
-- Création de nouvelles tâches
-- Suivi du statut des tâches (en cours/terminé)
-- Définition des priorités
+```bash
+# Avec Python 3
+python -m http.server 8000
 
-![Nouvelle tâche](assets/images/new-task.png)
+# Avec Node.js (npx)
+npx http-server
+```
 
-![Tâche complétée](assets/images/task-sucess.png)
+## ✨ Fonctionnalités
 
-## 🛠️ Structure du projet
+### 👥 Gestion des collaborateurs
+- ✅ Affichage de la liste des collaborateurs
+- 🔍 Recherche avancée (nom, email, entreprise)
+- 📊 Tri intelligent (nom, tâches complétées)
+- 📱 Interface responsive
+
+| ![Page utilisateur](assets/images/user-projetHub.png) |
+|:--:|
+| *Interface utilisateur détaillée* |
+
+### 📝 Gestion des tâches
+- ➕ Création de nouvelles tâches
+- 🎯 Système de priorités (Faible, Moyenne, Élevée, Urgente)
+- ✔️ Suivi du statut (En cours/Terminé)
+- 📋 Interface intuitive de gestion
+
+| ![Nouvelle tâche](assets/images/new-task.png) | ![Tâche complétée](assets/images/task-sucess.png) |
+|:--:|:--:|
+| *Création de tâche* | *Tâche terminée* |
+
+## 🏗️ Architecture du projet
 
 ```
 projetHub-E1/
-├── index.html          # Page principale (liste des collaborateurs)
-├── user.html           # Page de détail d'un utilisateur
-├── css/
-│   ├── style.css       # Styles principaux
-│   └── responsive.css  # Styles responsifs
-├── js/
-│   ├── main.js         # Script principal
-│   ├── api.js          # Gestion des appels API
-│   └── utils.js        # Fonctions utilitaires
-└── assets/
-    └── images/         # Images du projet
+├── 📄 index.html              # Page principale (liste des collaborateurs)
+├── 📄 user.html               # Page de détail d'un utilisateur
+├── 📁 css/
+│   ├── 🎨 style.css           # Styles principaux
+│   └── 📱 responsive.css      # Styles responsifs
+├── 📁 js/
+│   ├── ⚡ main.js             # Script principal et logique UI
+│   ├── 🌐 api.js              # Gestion des appels API (JSONPlaceholder)
+│   └── 🔧 utils.js            # Fonctions utilitaires
+└── 📁 assets/
+    ├── 🖼️ images/             # Captures d'écran et images
+    └── 📋 doc/                # Documentation du projet
 ```
-## 📄 Documentation du projet
 
-### Cahier des charges
-Le projet a été développé selon les spécifications définies dans le document officiel :
+## 🔧 Technologies utilisées
 
-📋 **[Épreuves Certifiantes E1](assets/doc/EPREUVES-CERTIFIANTES-E1.pdf)**
+- **Frontend**: HTML5, CSS3, JavaScript ES6+
+- **API**: [JSONPlaceholder](https://jsonplaceholder.typicode.com/) pour les données de test
+- **Serveur de développement**: http-server (Node.js)
+- **Design**: CSS Grid, Flexbox, Responsive Design
+## 📄 Documentation
 
-Ce document contient :
-- Les objectifs pédagogiques du projet
-- Les fonctionnalités attendues
-- Les critères d'évaluation
-- Les contraintes techniques
+### 📋 Cahier des charges
+Le projet répond aux spécifications académiques définies dans :
+**[📄 Épreuves Certifiantes E1](assets/doc/EPREUVES-CERTIFIANTES-E1.pdf)**
 
----
+**Contenu du document :**
+- 🎯 Objectifs pédagogiques
+- ⚙️ Fonctionnalités requises  
+- 📊 Critères d'évaluation
+- 🔧 Contraintes techniques
+
 ## 📱 Responsive Design
 
-L'application est entièrement responsive et s'adapte aux différentes tailles d'écran (desktop, tablette, mobile).
+✅ **Breakpoints supportés :**
+- 📱 Mobile : < 768px
+- 📟 Tablette : 768px - 1024px  
+- 🖥️ Desktop : > 1024px
 
-*Développé avec HTML5, CSS3 et JavaScript ES6+*
+## 📄 Licence
+
+Ce projet est développé dans un cadre pédagogique.
